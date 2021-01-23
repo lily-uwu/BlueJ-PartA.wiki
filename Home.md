@@ -44,9 +44,26 @@ The design must be an extension of this basic design.
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 02 | West from Valley | "Go West" from valley | No exit message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 01 | South from Drop Room  | "Go South" from Drop Room | Enter Gallery | Entered Gallery | |    
+| 02 | Invalid Direction | "Go West" from Drop Room | There is no door! message | There is no door! message | |    
+| 03 | Non Direction entered | "Go Gallery" from Drop Room | There is no door! message | There is no door! message | |  
+| 04 | Non Command entered | "Jump" | I don't know what you mean... message | I don't know what you mean... message | |   
+| 05 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | |   
+| 06 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | |  
+| 07 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | |   
+| 08 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | | 
+| 09 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | |   
+| 10 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | |    
+| 11 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | |    
+| 12 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | | 
+| 13 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | | 
+| 14 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | | 
+| 15 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | | 
+| 16 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | | 
+| 17 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | | 
+| 18 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | | 
+| 19 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | | 
+| 20 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | | 
 ## Game Walkthrough  
 ![Example Game](https://cdn.discordapp.com/attachments/315113461581479946/802361518891991050/unknown.png)
 
