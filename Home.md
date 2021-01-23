@@ -1,8 +1,11 @@
 # App06: Zuul Game Console Application
 *[Start by creating a GitHub repository by Using This BlueJ Template](https://github.com/BNU-CO452/App06-Zuul)*    
 *[Start by creating a GitHub repository by Using This IntelliJ Ultimate IDEA Template](https://github.com/BNU-CO452/IJ-App06-Zuul2)*
-## Description (10 Marks)
-*The student should replace this description with a full description of the completed game* 
+## Description
+This is a game based on the original Colossal Cave Adventure, however, in this version you are a
+thief who has broken into a store that houses many valuable goods. Your goal is to grab as many
+valuable items as you can carry and finally escape. The player must decide what items seem
+valuable to take as they have a limited weight.
    
 This game is based on the classic console based game  *Colossal Cave Adventure* by Will Crowther (1975) see
 * [Colossal Cave Adventure Play Through](https://www.youtube.com/watch?v=O3etkSoHrR8&ab_channel=GladeSwope)   
@@ -10,15 +13,6 @@ This game is based on the classic console based game  *Colossal Cave Adventure* 
 * [Colossal Cave Adventure Clone GitHub Repo](https://www.youtube.com/watch?v=UFu1WGJP6rQ&ab_channel=RedHatDeveloper)  
 * [GitHub Repository](https://github.com/tvall43/open-adventure)   
 * [Play the Game](https://www.amc.com/shows/halt-and-catch-fire/exclusives/colossal-cave-adventure)
-## User Requirements
-You have been tasked with creating a new small version of Zuul to use as proof of concept.  
-For this purpose you game should contain a minimum of 8 rooms for individual programmers,  12 rooms for a team of two and 16 rooms for a team of 3.  
-The game prototype must include the following new features:-
-1. Add a Player object with energy and a score.
-2. A set of Items that the player can pick up and use (minimum of 3 individually, 5 teams of 2, 7 teams of 3)
-3. A Map object that contains a set of interconnected rooms
-4. An increased set of recognised command words (minimum of 4 individually, 6 teams of 2, 8 teams of 3)
-5. A clear single objective.
 ## Game Map
 ![Zuul Starting Rooms](https://cdn.discordapp.com/attachments/568210802826280970/800851995095203850/unknown.png)
 ## Example of Game Requirements
