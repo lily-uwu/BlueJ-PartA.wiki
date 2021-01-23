@@ -47,18 +47,10 @@ The design must be an extension of this basic design.
 | 01 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
 | 02 | West from Valley | "Go West" from valley | No exit message |  | |    
 | 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-## Game Walkthroughs (Testing 40% of total)
-*To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
-These walkthroughs should include*
-1. Going into each of the rooms
-2. Winning the game
-3. Loosing the game
-4. Picking up each item
-5. Using each item
-6. Using each command word
-7. Updating the player status and score
+## Game Walkthrough
+
    
-![Example Game](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-01.jpg)
+![Example Game](https://cdn.discordapp.com/attachments/315113461581479946/802361046421209098/zuul-game-walkthrough.txt)
 ## Programming Issues (20 marks for 10 issues)
 *Each member of the team must have posted at least 3 issues and a total of 10 issues*
 ## Application Evaluation
