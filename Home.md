@@ -49,6 +49,8 @@ The design must be an extension of this basic design.
 | 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
 ## Game Walkthrough  
 ![Example Game](https://cdn.discordapp.com/attachments/315113461581479946/802361518891991050/unknown.png)
+
+
 **Walkthrough download**
 https://cdn.discordapp.com/attachments/315113461581479946/802361046421209098/zuul-game-walkthrough.txt
 ## Programming Issues (20 marks for 10 issues)
