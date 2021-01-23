@@ -32,9 +32,9 @@ more valuable goods. The player should try and find as many valuables as they ca
 
 
 ## Software Design
-### UML Use Case Diagram (20 Marks for 10 use cases)
-*The student should add a use case diagram summarising the functionality of the game* 
-![Use Case Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App06%20Use%20Cases.jpg)  
+### UML Use Case Diagram
+Use case diagram
+![Use Case Diagram](https://cdn.discordapp.com/attachments/315113461581479946/802373711263957062/unknown.png)  
 ### UML Class Diagram (20 marks for 10 classes)
 *The student should replace this class diagram with a class diagram of their completed game* 
 The design must be an extension of this basic design.   
