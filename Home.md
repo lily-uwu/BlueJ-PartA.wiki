@@ -13,11 +13,13 @@ This game is based on the classic console based game  *Colossal Cave Adventure* 
 * [Colossal Cave Adventure Clone GitHub Repo](https://www.youtube.com/watch?v=UFu1WGJP6rQ&ab_channel=RedHatDeveloper)  
 * [GitHub Repository](https://github.com/tvall43/open-adventure)   
 * [Play the Game](https://www.amc.com/shows/halt-and-catch-fire/exclusives/colossal-cave-adventure)
+
 ## Game Map
 ![Zuul Starting Rooms](https://cdn.discordapp.com/attachments/568210802826280970/800851995095203850/unknown.png)
 ## Example of Game Requirements
 The game consists of 11 rooms, 2 of which are locked. Players must try and find the Keycard and Key to enter these rooms and get
 more valuable goods. The player should try and find as many valuables as they can carry and escape.
+
 ### Item List
 1. Key
 2. Keycard
@@ -34,9 +36,10 @@ more valuable goods. The player should try and find as many valuables as they ca
 ## Software Design
 ### UML Use Case Diagram
 ![Use Case Diagram](https://cdn.discordapp.com/attachments/315113461581479946/802373711263957062/unknown.png)  
-### UML Class Diagram (20 marks for 10 classes)
+
+### UML Class Diagram
 ![Basic Design](https://cdn.discordapp.com/attachments/315113461581479946/802374158906425384/diagram.jpeg.png)
-*The student should include a more detailed Class Diagram *
+
 ## Black Box Testing (40 marks for 20 Black Box Tests)
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
@@ -61,6 +64,7 @@ more valuable goods. The player should try and find as many valuables as they ca
 | 18 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | | 
 | 19 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | | 
 | 20 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | | 
+
 ## Game Walkthrough  
 ![Example Game](https://cdn.discordapp.com/attachments/315113461581479946/802361518891991050/unknown.png)
 
@@ -69,6 +73,7 @@ more valuable goods. The player should try and find as many valuables as they ca
 https://cdn.discordapp.com/attachments/315113461581479946/802361046421209098/zuul-game-walkthrough.txt
 ## Programming Issues (20 marks for 10 issues)
 *Each member of the team must have posted at least 3 issues and a total of 10 issues*
+
 ## Application Evaluation
 1. The programming could be much more optimised with fixes such as changing multiple if statements to switch ones.
 2. Enemies could be implemented to make gameplay more exciting.
