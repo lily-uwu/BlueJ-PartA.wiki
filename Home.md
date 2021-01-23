@@ -33,7 +33,6 @@ more valuable goods. The player should try and find as many valuables as they ca
 
 ## Software Design
 ### UML Use Case Diagram
-Use case diagram
 ![Use Case Diagram](https://cdn.discordapp.com/attachments/315113461581479946/802373711263957062/unknown.png)  
 ### UML Class Diagram (20 marks for 10 classes)
 *The student should replace this class diagram with a class diagram of their completed game* 
