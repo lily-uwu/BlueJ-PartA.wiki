@@ -47,10 +47,10 @@ The design must be an extension of this basic design.
 | 01 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
 | 02 | West from Valley | "Go West" from valley | No exit message |  | |    
 | 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-## Game Walkthrough
-
-   
-![Example Game](https://cdn.discordapp.com/attachments/315113461581479946/802361046421209098/zuul-game-walkthrough.txt)
+## Game Walkthrough  
+![Example Game](https://cdn.discordapp.com/attachments/315113461581479946/802361518891991050/unknown.png)
+**Walkthrough download**
+https://cdn.discordapp.com/attachments/315113461581479946/802361046421209098/zuul-game-walkthrough.txt
 ## Programming Issues (20 marks for 10 issues)
 *Each member of the team must have posted at least 3 issues and a total of 10 issues*
 ## Application Evaluation
