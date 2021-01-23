@@ -16,10 +16,20 @@ This game is based on the classic console based game  *Colossal Cave Adventure* 
 ## Game Map
 ![Zuul Starting Rooms](https://cdn.discordapp.com/attachments/568210802826280970/800851995095203850/unknown.png)
 ## Example of Game Requirements
-Out game will consist of 12 rooms based on the classic Calossal Cave Adventure and the objective is to find the hidden treasure which is in a room that is difficult to find.  Some of the rooms have items that must be used in order to progress.
+The game consists of 11 rooms, 2 of which are locked. Players must try and find the Keycard and Key to enter these rooms and get
+more valuable goods. The player should try and find as many valuables as they can carry and escape.
 ### Item List
-1. Tennis racquet
-2. Ball can't be picked up without having a tennis racquet.
+1. Key
+2. Keycard
+3. Coat
+4. Drink
+5. Painting
+6. Jewel
+7. Computer
+8. Phone
+9. Sack
+10. Toolbag
+
 
 ## Software Design
 ### UML Use Case Diagram (20 Marks for 10 use cases)
