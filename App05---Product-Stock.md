@@ -9,7 +9,7 @@ This application is made to simulate an application used for stock control. Prod
 ### UML: Use Case Diagram
 ![UML: Use Case Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/UCD-App05.jpg)
 
-### UML: Class Diagram (10 marks)
+### UML: Class Diagram
 
 ![UML: Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Class%20Diagram1.jpg)   
 ## Testing
@@ -41,13 +41,13 @@ Links to testing
 [Tests 1 to 7.txt](https://cdn.discordapp.com/attachments/315113461581479946/803462118162563082/Tests_1_to_7.txt)   
 [Tests 8 to 17.txt](https://cdn.discordapp.com/attachments/315113461581479946/803462121202515988/Tests_8_to_17.txt)   
 
-## Evaluation (10  Marks)
+## Evaluation 
 *Imagine that Amazon were considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
 * UI to be added
 * Products stored in a database
 * Stock list to be accessed from anywhere
 * Users to be added
-* Feature 5
+* Products to be categorised
 
 
 
