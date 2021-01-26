@@ -47,8 +47,8 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 ![UML: Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Class%20Diagram1.jpg)   
 ## Testing
 
-### Black Box Testing (10 marks)
-*The student must complete the following black box tests.  The actual product name and id can be changed*
+### Black Box Testing
+
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Add Product | id = 100,<br/> Name = "Apples" | Product added | Product Added | |
@@ -69,12 +69,10 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 16 | Search Product | name = "App" | 1 Product Listed | 1 Product Listed | |
 | 17 | Low Stock | amount = 2 | 3 Products Listed | 3 Product listed | |
 
-*Rename should have been added, and rename with a blank name*
+*Links to testing*
 
-*The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
-
-[Tests 1 to 7.txt]()   
-[Tests 8 to 17.txt]()   
+[Tests 1 to 7.txt](https://cdn.discordapp.com/attachments/315113461581479946/803462118162563082/Tests_1_to_7.txt)   
+[Tests 8 to 17.txt](https://cdn.discordapp.com/attachments/315113461581479946/803462121202515988/Tests_8_to_17.txt)   
 
 ## Evaluation (10  Marks)
 *Imagine that Amazon were considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
