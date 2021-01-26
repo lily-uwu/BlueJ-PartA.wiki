@@ -75,3 +75,5 @@ more valuable goods. The player should try and find as many valuables as they ca
 1. The programming could be much more optimised with fixes such as changing multiple if statements to switch ones.
 2. Enemies could be implemented to make gameplay more exciting.
 3. For the version of the game I created, I feel a UI would be very beneficial to make the amount of commands and items reduce clutter.
+4. Health should be implemented to increase the challenge of keeping track of multiple stats.
+5. Player name and initial stats (health, energy etc.) should be personally customisable on game start.
