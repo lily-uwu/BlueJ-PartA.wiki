@@ -67,8 +67,9 @@ more valuable goods. The player should try and find as many valuables as they ca
 
 *[Download Walkthrough](https://cdn.discordapp.com/attachments/315113461581479946/802361518891991050/unknown.png)*
 
-## Programming Issues (20 marks for 10 issues)
-*Each member of the team must have posted at least 3 issues and a total of 10 issues*
+## Programming Issues
+
+![Programming issues posted](https://cdn.discordapp.com/attachments/315113461581479946/803478238696570910/unknown.png)
 
 ## Application Evaluation
 1. The programming could be much more optimised with fixes such as changing multiple if statements to switch ones.
