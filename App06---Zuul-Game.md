@@ -40,8 +40,8 @@ more valuable goods. The player should try and find as many valuables as they ca
 ### UML Class Diagram
 ![Basic Design](https://cdn.discordapp.com/attachments/315113461581479946/802374158906425384/diagram.jpeg.png)
 
-## Black Box Testing (40 marks for 20 Black Box Tests)
-*Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
+## Black Box Testing
+*All black box testing done*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
 | 01 | South from Drop Room  | "go south" from Drop Room | Enter Gallery | Entered Gallery | |    
