@@ -44,14 +44,14 @@ more valuable goods. The player should try and find as many valuables as they ca
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 | South from Drop Room  | "Go South" from Drop Room | Enter Gallery | Entered Gallery | |    
-| 02 | Invalid Direction | "Go West" from Drop Room | There is no door! message | There is no door! message | |    
-| 03 | Non Direction entered | "Go Gallery" from Drop Room | There is no door! message | There is no door! message | |  
-| 04 | Non Command entered | "Jump" | I don't know what you mean... message | I don't know what you mean... message | |   
-| 05 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | |   
-| 06 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | |  
-| 07 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | |   
-| 08 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | | 
+| 01 | South from Drop Room  | "go south" from Drop Room | Enter Gallery | Entered Gallery | |    
+| 02 | Invalid Direction | "go west" from Drop Room | There is no door! message | There is no door! message | |    
+| 03 | Unknown Direction entered | "go gallery" from Drop Room | There is no door! message | There is no door! message | |  
+| 04 | Unknown Command entered | "jump" | I don't know what you mean... message | I don't know what you mean... message | |   
+| 05 | Get Unknown Item | "get apple" | Item not found error | Item not found error | |   
+| 06 | Escape in Invalid Room | "escape" in computer room | Go to escape room error | Go to escape room error | |  
+| 07 | Escape rope while overweight | "escape" in escape room while overweight | You are overweight error | You are overweight error | |   
+| 08 | Escape front exit while low energy | "escape" in front exit while low energy | You don't have enough energy error | You don't have enough energy error | | 
 | 09 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | |   
 | 10 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | |    
 | 11 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | |    
