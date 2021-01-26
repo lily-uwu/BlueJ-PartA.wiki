@@ -7,7 +7,7 @@ This application is made to simulate an application used for stock control. Prod
 
 ## Program Design
 ### UML: Use Case Diagram
-![UML: Use Case Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/UCD-App05.jpg)
+![UML: Use Case Diagram](https://cdn.discordapp.com/attachments/315113461581479946/803476320603602964/unknown.png)
 
 ### UML: Class Diagram
 
