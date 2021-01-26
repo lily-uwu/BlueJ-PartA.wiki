@@ -65,8 +65,7 @@ more valuable goods. The player should try and find as many valuables as they ca
 | 19 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | | 
 | 20 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | | 
 
-## Game Walkthrough  
-![Example Game](https://cdn.discordapp.com/attachments/315113461581479946/802361518891991050/unknown.png)
+*[Download Walkthrough](https://cdn.discordapp.com/attachments/315113461581479946/802361518891991050/unknown.png)*
 
 
 **Walkthrough download**
