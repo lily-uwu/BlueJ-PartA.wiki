@@ -11,7 +11,7 @@ This application is made to simulate an application used for stock control. Prod
 
 ### UML: Class Diagram
 
-![UML: Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Class%20Diagram1.jpg)   
+![UML: Class Diagram](https://cdn.discordapp.com/attachments/315113461581479946/803472788698038292/unknown.png)   
 ## Testing
 
 ### Black Box Testing
