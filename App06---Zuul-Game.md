@@ -45,25 +45,25 @@ more valuable goods. The player should try and find as many valuables as they ca
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
 | 01 | South from Drop Room  | "go south" from Drop Room | Enter Gallery | Entered Gallery | |    
-| 02 | Invalid Direction | "go west" from Drop Room | There is no door! message | There is no door! message | |    
-| 03 | Unknown Direction entered | "go gallery" from Drop Room | There is no door! message | There is no door! message | |  
-| 04 | Unknown Command entered | "jump" | I don't know what you mean... message | I don't know what you mean... message | |   
-| 05 | Get Unknown Item | "get apple" | Item not found error | Item not found error | |   
-| 06 | Escape in Invalid Room | "escape" in computer room | Go to escape room error | Go to escape room error | |  
-| 07 | Escape rope while overweight | "escape" in escape room while overweight | You are overweight error | You are overweight error | |   
-| 08 | Escape front exit while low energy | "escape" in front exit while low energy | You don't have enough energy error | You don't have enough energy error | | 
-| 09 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | |   
-| 10 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | |    
-| 11 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | |    
-| 12 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | | 
-| 13 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | | 
-| 14 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | | 
-| 15 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | | 
-| 16 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | | 
-| 17 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | | 
-| 18 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | | 
-| 19 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | | 
-| 20 | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | | 
+| 02 | Invalid Direction | "go west" from Drop Room | Error returned | There is no door! message | |    
+| 03 | Unknown Direction entered | "go gallery" from Drop Room | Error returned | There is no door! error | |  
+| 04 | Unknown Command entered | "jump" | Error returned | I don't know what you mean... error | |   
+| 05 | Get Unknown Item | "get apple" | Error returned | Item not found error | |   
+| 06 | Escape in Invalid Room | "escape" in computer room | Error returned | Go to escape room error | |  
+| 07 | Escape rope while overweight | "escape" in escape room while overweight | Error returned | You are overweight error | |   
+| 08 | Escape front exit while low energy | "escape" in front exit while low energy | Error returned | You don't have enough energy error | | 
+| 09 | Get item exceeding max weight | "get item" while max weight | Error returned | Item added to inventory, notification of exceeding max weight | |   
+| 10 | Use an unusable item | "use computer" | Error returned | Nothing returned | |    
+| 11 | Use an item you don't have | "use item" | Error returned | You don't have this item error | |    
+| 12 | Use without second word | "use" | Error returned | You don't have this item... error | | 
+| 13 | Go to locked room | "go east" from manager office to key room | Error returned | This room is locked... error | | 
+| 14 | Use item | "use sack" | Sack is used, item is removed | Sack is used (max weight increased) and removed from inventory | | 
+| 15 | Look around | "look" | Prints room inventory | Room inventory printed | | 
+| 16 | Drop item | "drop computer" | Item dropped | Item dropped | | 
+| 17 | Drop invalid item | "drop item" | Error returned | Item not found... error | | 
+| 18 | Drop item no second word | "drop" | Error returned | Drop what? error | | 
+| 19 | Print inventory | "inventory" | Inventory printed | Inventory printed | | 
+| 20 | Quit with second word | "quit game" | Error returned | Quit what? error | | 
 
 *[Download Walkthrough](https://cdn.discordapp.com/attachments/315113461581479946/802361518891991050/unknown.png)*
 
