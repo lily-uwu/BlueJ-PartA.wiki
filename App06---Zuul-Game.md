@@ -67,9 +67,6 @@ more valuable goods. The player should try and find as many valuables as they ca
 
 *[Download Walkthrough](https://cdn.discordapp.com/attachments/315113461581479946/802361518891991050/unknown.png)*
 
-
-**Walkthrough download**
-https://cdn.discordapp.com/attachments/315113461581479946/802361046421209098/zuul-game-walkthrough.txt
 ## Programming Issues (20 marks for 10 issues)
 *Each member of the team must have posted at least 3 issues and a total of 10 issues*
 
